@@ -12,8 +12,8 @@ nghiên cứu khoa học.
 ### **1. Lịch làm việc chung của bệnh viện**
 Bệnh viện Đông Thương làm việc tất cả các ngày trong tuần, thời gian cụ thể như sau:
 + **Thứ 2 – Thứ 6:**
-+ Trong giờ hành chính: 07:30 – 16:30
-+ Ngoài giờ hành chính: 16:30 – 21:00
+    + Trong giờ hành chính: 07:30 – 16:30
+    + Ngoài giờ hành chính: 16:30 – 21:00
 + **Thứ 7 – Chủ nhật:** 8:00 – 17:00
 Ngoài ra, bệnh viện tiếp nhận các trường hợp cấp cứu 24/7, bất kể ngày lễ Tết.
 
@@ -37,10 +37,7 @@ khác nhau:
 + Khoa Nam Học – Cột Sống
 + Khoa Hợp tác- phát triển Châm cứu Quốc tế
 + Khoa Nhi
-+ Phòng khám Chuyên gia Cao cấp
-+ Phòng Khám Và Chữa Bệnh Theo Yêu Cầu
 + Khoa Điều Trị Cột Sống Ít Xâm Lấn
-+ Khoa điều trị và chăm sóc trẻ tự kỷ
 + Khoa Điều trị toàn diện
 + Khoa Lão
 + Khoa Ngoại Châm Tê
@@ -49,9 +46,7 @@ khác nhau:
 + Khoa Điều Trị Và Chăm Sóc Trẻ Bại Não
 + Khoa Dinh dưỡng – Tiết chế
 + Khoa Điều trị liệt vận động ngôn ngữ – Trẻ em
-+ Bệnh nhiệt đới
 + Khoa dưỡng sinh, xoa bóp, bấm huyệt
-+ Khoa Điều Trị Quốc Tế
 + Khoa Điều trị nội trú ban ngày
 
 ### 2. Bảng giá và chi phí khám bệnh
@@ -97,6 +92,7 @@ Trong quá trình châm cứu, bạn nên giữ tinh thần thoải mái, các c
 ** 1. Bệnh viện Đông Thương có khám bảo hiểm không? **
 Bệnh viện Đông Thương có áp dụng khám bảo hiểm y tế theo đúng quy định. Bệnh nhân cần mang theo căn cước 
 công dân, thẻ bảo hiểm y tế và giấy chuyển tuyến để được hưởng đầy đủ quyền lợi.
+
 ** 2. Bệnh viện Đông Thương có khám thứ bảy, chủ nhật không? **
 Bệnh viện Đông Thương có làm việc vào thứ bảy và chủ nhật. Thời gian cụ thể từ 8:00 – 17:00.
 
