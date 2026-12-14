@@ -19,6 +19,15 @@ namespace DAL
                 "SELECT * FROM PhieuKham");
         }
 
+        public DataTable GetHoSoKham()
+        {
+            return _dp.ExecuteQuery(
+                @"SELECT hs.MaHS, hs.MaHS + ' - ' + bn.HoTen AS HienThi
+                  FROM HoSoKhamBenh hs
+                  INNER JOIN BenhNhan bn ON bn.MaBN = hs.MaBN
+                  ORDER BY hs.NgayTao DESC");
+        }
+
         public DataTable GetById(string maPK)
         {
             return _dp.ExecuteQuery(
