@@ -19,6 +19,11 @@ namespace BUS
             return _dal.GetAll();
         }
 
+        public DataTable GetHoSoKham()
+        {
+            return _dal.GetHoSoKham();
+        }
+
         public BusinessResult Insert(
             PhieuKhamDTO phieu)
         {

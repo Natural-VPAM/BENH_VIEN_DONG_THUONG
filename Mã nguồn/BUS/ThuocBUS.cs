@@ -3,11 +3,20 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using System.Data;
+using DAL;
 
 namespace BUS
 {
     public class ThuocBUS
     {
+        private readonly ThuocDAL _dal = new ThuocDAL();
+
+        public DataTable GetAll()
+        {
+            return _dal.GetAll();
+        }
+
         public BusinessResult ValidateSoLuong(
         int soLuong)
         {
