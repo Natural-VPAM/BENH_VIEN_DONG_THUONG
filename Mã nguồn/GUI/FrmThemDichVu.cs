@@ -16,9 +16,28 @@ namespace GUI
         private readonly DichVuBUS _bus =
         new();
 
+        public string MaDV { get; private set; }
+        public int SoLuong { get; private set; }
+
         public FrmThemDichVu()
         {
             InitializeComponent();
+            this.Load += FrmThemDichVu_Load;
+        }
+
+        private void FrmThemDichVu_Load(object sender, EventArgs e)
+        {
+            try
+            {
+                cboDichVu.DisplayMember = "TenDV";
+                cboDichVu.ValueMember = "MaDV";
+                cboDichVu.DataSource = _bus.GetAll();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Không thể tải danh sách dịch vụ: " + ex.Message,
+                    "Lỗi tải dữ liệu", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
         }
 
         private void btnThem_Click(
@@ -38,8 +57,17 @@ namespace GUI
             if (!result.Success)
                 return;
 
-            DialogResult =
-                DialogResult.OK;
+            if (cboDichVu.SelectedValue == null)
+            {
+                MessageBox.Show("Chọn dịch vụ trước khi thêm.",
+                    "Thiếu thông tin", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+
+            MaDV = cboDichVu.SelectedValue.ToString();
+            SoLuong = soLuong;
+            DialogResult = DialogResult.OK;
+            Close();
         }
     }
 }

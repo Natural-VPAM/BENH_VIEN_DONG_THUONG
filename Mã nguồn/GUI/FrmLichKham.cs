@@ -16,6 +16,8 @@ namespace GUI
     {
         private readonly LichKhamBUS _bus =
         new();
+        private readonly BenhNhanBUS _benhNhanBus = new BenhNhanBUS();
+        private readonly BacSiBUS _bacSiBus = new BacSiBUS();
 
         public FrmLichKham()
         {
@@ -26,6 +28,22 @@ namespace GUI
         object sender,
         EventArgs e)
         {
+            try
+            {
+                cboBenhNhan.DisplayMember = "HoTen";
+                cboBenhNhan.ValueMember = "MaBN";
+                cboBenhNhan.DataSource = _benhNhanBus.GetAll();
+
+                cboBacSi.DisplayMember = "HoTen";
+                cboBacSi.ValueMember = "MaBS";
+                cboBacSi.DataSource = _bacSiBus.GetAll();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Không thể tải danh sách bệnh nhân/bác sĩ: " + ex.Message,
+                    "Lỗi tải dữ liệu", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+
             LoadData();
         }
 
@@ -44,15 +62,9 @@ namespace GUI
                 {
                     MaLich = txtMaLich.Text,
 
-                    MaBN =
-                        cboBenhNhan
-                        .SelectedValue
-                        .ToString()!,
+                    MaBN = cboBenhNhan.SelectedValue?.ToString() ?? string.Empty,
 
-                    MaBS =
-                        cboBacSi
-                        .SelectedValue
-                        .ToString()!,
+                    MaBS = cboBacSi.SelectedValue?.ToString() ?? string.Empty,
 
                     NgayKham =
                         dtNgay.Value.Date,

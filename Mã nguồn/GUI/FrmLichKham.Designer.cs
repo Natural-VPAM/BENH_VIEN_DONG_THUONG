@@ -35,7 +35,6 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.components = new System.ComponentModel.Container();
             this.txtMaLich = new System.Windows.Forms.TextBox();
             this.cboBenhNhan = new System.Windows.Forms.ComboBox();
             this.cboBacSi = new System.Windows.Forms.ComboBox();
@@ -43,54 +42,164 @@
             this.dtGio = new System.Windows.Forms.DateTimePicker();
             this.dgvLichKham = new System.Windows.Forms.DataGridView();
             this.btnDatLich = new System.Windows.Forms.Button();
+            this.label1 = new System.Windows.Forms.Label();
+            this.label2 = new System.Windows.Forms.Label();
+            this.label3 = new System.Windows.Forms.Label();
+            this.label4 = new System.Windows.Forms.Label();
+            this.label5 = new System.Windows.Forms.Label();
+            this.label6 = new System.Windows.Forms.Label();
             ((System.ComponentModel.ISupportInitialize)(this.dgvLichKham)).BeginInit();
             this.SuspendLayout();
-            AddLabel("QUẢN LÝ LỊCH KHÁM", 24, 18, 500, true, 18F);
-            AddLabel("Mã lịch", 24, 72, 100, false, 9F);
-            AddLabel("Bệnh nhân", 300, 72, 100, false, 9F);
-            AddLabel("Bác sĩ", 24, 116, 100, false, 9F);
-            AddLabel("Ngày khám", 300, 116, 100, false, 9F);
-            AddLabel("Giờ khám", 570, 116, 100, false, 9F);
+            // 
+            // txtMaLich
+            // 
             this.txtMaLich.Location = new System.Drawing.Point(125, 68);
-            this.txtMaLich.Size = new System.Drawing.Size(150, 23);
+            this.txtMaLich.Name = "txtMaLich";
+            this.txtMaLich.Size = new System.Drawing.Size(150, 22);
+            this.txtMaLich.TabIndex = 0;
+            // 
+            // cboBenhNhan
+            // 
             this.cboBenhNhan.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.cboBenhNhan.Location = new System.Drawing.Point(400, 68);
+            this.cboBenhNhan.Location = new System.Drawing.Point(458, 65);
+            this.cboBenhNhan.Name = "cboBenhNhan";
             this.cboBenhNhan.Size = new System.Drawing.Size(280, 24);
+            this.cboBenhNhan.TabIndex = 1;
+            // 
+            // cboBacSi
+            // 
             this.cboBacSi.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.cboBacSi.Location = new System.Drawing.Point(125, 112);
+            this.cboBacSi.Name = "cboBacSi";
             this.cboBacSi.Size = new System.Drawing.Size(220, 24);
+            this.cboBacSi.TabIndex = 2;
+            // 
+            // dtNgay
+            // 
             this.dtNgay.Format = System.Windows.Forms.DateTimePickerFormat.Short;
-            this.dtNgay.Location = new System.Drawing.Point(400, 112);
-            this.dtNgay.Size = new System.Drawing.Size(150, 23);
-            this.dtGio.Format = System.Windows.Forms.DateTimePickerFormat.Custom;
+            this.dtNgay.Location = new System.Drawing.Point(458, 114);
+            this.dtNgay.Name = "dtNgay";
+            this.dtNgay.Size = new System.Drawing.Size(150, 22);
+            this.dtNgay.TabIndex = 3;
+            // 
+            // dtGio
+            // 
             this.dtGio.CustomFormat = "HH:mm";
-            this.dtGio.ShowUpDown = true;
+            this.dtGio.Format = System.Windows.Forms.DateTimePickerFormat.Custom;
             this.dtGio.Location = new System.Drawing.Point(670, 112);
-            this.dtGio.Size = new System.Drawing.Size(100, 23);
+            this.dtGio.Name = "dtGio";
+            this.dtGio.ShowUpDown = true;
+            this.dtGio.Size = new System.Drawing.Size(100, 22);
+            this.dtGio.TabIndex = 4;
+            // 
+            // dgvLichKham
+            // 
+            this.dgvLichKham.AllowUserToAddRows = false;
+            this.dgvLichKham.AllowUserToDeleteRows = false;
+            this.dgvLichKham.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.dgvLichKham.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
+            this.dgvLichKham.ColumnHeadersHeight = 29;
+            this.dgvLichKham.Location = new System.Drawing.Point(24, 170);
+            this.dgvLichKham.Name = "dgvLichKham";
+            this.dgvLichKham.ReadOnly = true;
+            this.dgvLichKham.RowHeadersVisible = false;
+            this.dgvLichKham.RowHeadersWidth = 51;
+            this.dgvLichKham.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
+            this.dgvLichKham.Size = new System.Drawing.Size(872, 350);
+            this.dgvLichKham.TabIndex = 6;
+            // 
+            // btnDatLich
+            // 
             this.btnDatLich.Location = new System.Drawing.Point(790, 105);
+            this.btnDatLich.Name = "btnDatLich";
             this.btnDatLich.Size = new System.Drawing.Size(100, 34);
+            this.btnDatLich.TabIndex = 5;
             this.btnDatLich.Text = "Đặt lịch";
             this.btnDatLich.UseVisualStyleBackColor = true;
             this.btnDatLich.Click += new System.EventHandler(this.btnDatLich_Click);
-            this.dgvLichKham.AllowUserToAddRows = false;
-            this.dgvLichKham.AllowUserToDeleteRows = false;
-            this.dgvLichKham.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) | System.Windows.Forms.AnchorStyles.Left) | System.Windows.Forms.AnchorStyles.Right)));
-            this.dgvLichKham.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
-            this.dgvLichKham.Location = new System.Drawing.Point(24, 170);
-            this.dgvLichKham.ReadOnly = true;
-            this.dgvLichKham.RowHeadersVisible = false;
-            this.dgvLichKham.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.dgvLichKham.Size = new System.Drawing.Size(872, 350);
-            this.Controls.AddRange(new System.Windows.Forms.Control[] { this.txtMaLich, this.cboBenhNhan, this.cboBacSi, this.dtNgay, this.dtGio, this.btnDatLich, this.dgvLichKham });
+            // 
+            // label1
+            // 
+            this.label1.AutoSize = true;
+            this.label1.Location = new System.Drawing.Point(376, 65);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(76, 16);
+            this.label1.TabIndex = 7;
+            this.label1.Text = "Bệnh nhân: ";
+            // 
+            // label2
+            // 
+            this.label2.AutoSize = true;
+            this.label2.Location = new System.Drawing.Point(63, 68);
+            this.label2.Name = "label2";
+            this.label2.Size = new System.Drawing.Size(55, 16);
+            this.label2.TabIndex = 8;
+            this.label2.Text = "Mã lịch: ";
+            // 
+            // label3
+            // 
+            this.label3.AutoSize = true;
+            this.label3.Location = new System.Drawing.Point(45, 119);
+            this.label3.Name = "label3";
+            this.label3.Size = new System.Drawing.Size(0, 16);
+            this.label3.TabIndex = 9;
+            // 
+            // label4
+            // 
+            this.label4.AutoSize = true;
+            this.label4.Location = new System.Drawing.Point(387, 114);
+            this.label4.Name = "label4";
+            this.label4.Size = new System.Drawing.Size(46, 16);
+            this.label4.TabIndex = 10;
+            this.label4.Text = "Ngày: ";
+            // 
+            // label5
+            // 
+            this.label5.AutoSize = true;
+            this.label5.Location = new System.Drawing.Point(620, 115);
+            this.label5.Name = "label5";
+            this.label5.Size = new System.Drawing.Size(34, 16);
+            this.label5.TabIndex = 11;
+            this.label5.Text = "Giờ: ";
+            // 
+            // label6
+            // 
+            this.label6.AutoSize = true;
+            this.label6.Location = new System.Drawing.Point(66, 112);
+            this.label6.Name = "label6";
+            this.label6.Size = new System.Drawing.Size(52, 16);
+            this.label6.TabIndex = 12;
+            this.label6.Text = "Bác sĩ: ";
+            // 
+            // FrmLichKham
+            // 
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(920, 550);
+            this.Controls.Add(this.label6);
+            this.Controls.Add(this.label5);
+            this.Controls.Add(this.label4);
+            this.Controls.Add(this.label3);
+            this.Controls.Add(this.label2);
+            this.Controls.Add(this.label1);
+            this.Controls.Add(this.txtMaLich);
+            this.Controls.Add(this.cboBenhNhan);
+            this.Controls.Add(this.cboBacSi);
+            this.Controls.Add(this.dtNgay);
+            this.Controls.Add(this.dtGio);
+            this.Controls.Add(this.btnDatLich);
+            this.Controls.Add(this.dgvLichKham);
             this.MinimumSize = new System.Drawing.Size(820, 480);
+            this.Name = "FrmLichKham";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Lịch khám - Bệnh viện Đông Thương";
             this.Load += new System.EventHandler(this.FrmLichKham_Load);
             ((System.ComponentModel.ISupportInitialize)(this.dgvLichKham)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
+
         }
 
         private void AddLabel(string text, int x, int y, int width, bool bold, float size)
@@ -108,5 +217,12 @@
         }
 
         #endregion
+
+        private System.Windows.Forms.Label label1;
+        private System.Windows.Forms.Label label2;
+        private System.Windows.Forms.Label label3;
+        private System.Windows.Forms.Label label4;
+        private System.Windows.Forms.Label label5;
+        private System.Windows.Forms.Label label6;
     }
 }

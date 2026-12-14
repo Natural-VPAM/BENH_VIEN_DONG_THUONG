@@ -17,6 +17,10 @@ namespace GUI
         public FrmMain()
         {
             InitializeComponent();
+            btnBenhNhan.Click += btnBenhNhan_Click;
+            btnLichKham.Click += btnLichKham_Click;
+            btnPhieuKham.Click += btnPhieuKham_Click;
+            btnThanhToan.Click += btnThanhToan_Click;
         }
 
         private void OpenChildForm(

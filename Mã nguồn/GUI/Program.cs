@@ -16,6 +16,13 @@ namespace GUI
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
+
+            using (FrmDangNhap loginForm = new FrmDangNhap())
+            {
+                if (loginForm.ShowDialog() != DialogResult.OK)
+                    return;
+            }
+
             Application.Run(new FrmMain());
         }
     }

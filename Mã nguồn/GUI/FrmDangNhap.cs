@@ -35,12 +35,8 @@ namespace GUI
             if (!result.Success)
                 return;
 
-            FrmMain frm =
-                new FrmMain();
-
-            frm.Show();
-
-            Hide();
+            DialogResult = DialogResult.OK;
+            Close();
         }
     }
 }
