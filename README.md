@@ -12,8 +12,6 @@
 |:---:|---|---|---|
 | 01 | **Nguyễn Trung Hiếu** | **Toàn bộ đề tài: Quản lý Bệnh viện Đông Thương** | 1. Tiếp nhận bệnh nhân, cập nhật hồ sơ và lập phiếu khám (`FrmTiepNhan`)<br>2. Quản lý hồ sơ bệnh án, chẩn đoán và khám bệnh (`FrmKhamBenh`)<br>3. Kê đơn thuốc điện tử, chọn thuốc và xác định số lượng, liều dùng<br>4. Quản lý danh mục thuốc: thêm, sửa, xóa, tìm kiếm (`FrmKhoThuoc`)<br>5. Lập phiếu nhập kho và theo dõi số lượng tồn kho thuốc<br>6. Quản lý phòng, giường bệnh và trạng thái sử dụng<br>7. Tổng hợp chi phí khám, thuốc, giường; tính giảm trừ BHYT, thanh toán và in hóa đơn (`FrmVienPhi`)<br>8. Quản lý nhân viên, bác sĩ, tài khoản và phân quyền sử dụng<br>9. Thống kê doanh thu viện phí, lượt khám và tồn kho thuốc |
 
-> **Ghi chú:** Tài liệu gốc xác định Nguyễn Trung Hiếu là người thực hiện đề tài; không có phân công theo nhiều thành viên. Các chức năng trên được tổng hợp từ các nhóm yêu cầu chức năng và phần thiết kế hệ thống.
-
 ## 2. Nhóm chức năng chính
 
 ### 2.1. Tiếp nhận bệnh nhân và khám bệnh
